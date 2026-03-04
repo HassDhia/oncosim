@@ -1,0 +1,86 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bao et~al.(2023)Bao, Shen, Jia, and Jiang]{bao2023deep}
+Jiawei Bao, Chenyang Shen, Xun Jia, and Steve~B Jiang.
+\newblock Deep reinforcement learning for beam angle optimization in
+  intensity-modulated radiation therapy.
+\newblock \emph{Medical Physics}, 50\penalty0 (8):\penalty0 5042--5054, 2023.
+
+\bibitem[Fowler(2010)]{fowler2010linear}
+Jack~F Fowler.
+\newblock 21 years of biologically effective dose.
+\newblock \emph{The British Journal of Radiology}, 83\penalty0 (991):\penalty0
+  554--568, 2010.
+
+\bibitem[Lim et~al.(2024)Lim, Chen, and Wang]{lim2024review}
+Carmen Lim, Xiaodong Chen, and Hesheng Wang.
+\newblock A comprehensive review of machine learning and deep learning in
+  radiation therapy treatment planning.
+\newblock \emph{Physica Medica}, 119:\penalty0 103300, 2024.
+
+\bibitem[Lyman(1985)]{lkb_ntcp}
+John~T Lyman.
+\newblock Fitting of normal tissue tolerance data to an analytic function.
+\newblock \emph{International Journal of Radiation Oncology, Biology, Physics},
+  11\penalty0 (10):\penalty0 1699--1706, 1985.
+
+\bibitem[Mahmood et~al.(2018)Mahmood, Babier, McNiven, Diamant, and
+  Chan]{mahmood2018automated}
+Rafid Mahmood, Aaron Babier, Andrea McNiven, Adam Diamant, and Timothy C~Y
+  Chan.
+\newblock Automated treatment planning in radiation therapy using generative
+  adversarial networks.
+\newblock \emph{Proceedings of Machine Learning Research}, 85:\penalty0 1--15,
+  2018.
+
+\bibitem[Raffin et~al.(2021)Raffin, Hill, Gleave, Kanervisto, Ernestus, and
+  Dorber]{raffin2021sb3}
+Antonin Raffin, Ashley Hill, Adam Gleave, Anssi Kanervisto, Maximilian
+  Ernestus, and Noah Dorber.
+\newblock Stable-{B}aselines3: Reliable reinforcement learning implementations.
+\newblock \emph{Journal of Machine Learning Research}, 22\penalty0
+  (268):\penalty0 1--8, 2021.
+
+\bibitem[Schulman et~al.(2017)Schulman, Wolski, Dhariwal, Radford, and
+  Klimov]{schulman2017proximal}
+John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov.
+\newblock Proximal policy optimization algorithms.
+\newblock \emph{arXiv preprint arXiv:1707.06347}, 2017.
+
+\bibitem[Shen et~al.(2020)Shen, Nguyen, Chen, Gonzalez, McBeth, Albuquerque,
+  and Jiang]{shen2020intelligent}
+Chenyang Shen, Dan Nguyen, Liyuan Chen, Yesenia Gonzalez, Rafe McBeth, Kevin
+  Albuquerque, and Steve~B Jiang.
+\newblock An intelligent treatment planning framework for radiation therapy
+  using deep reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:2003.01960}, 2020.
+
+\bibitem[Towers et~al.(2023)Towers, Terry, Kwiatkowski, Balis, de~Cola, Deleu,
+  Goul\~{a}o, Kallinteris, KG, Krimmel, et~al.]{towers2023gymnasium}
+Mark Towers, Jordan~K Terry, Ariel Kwiatkowski, John~U Balis, Gianluca de~Cola,
+  Tristan Deleu, Manuel Goul\~{a}o, Andreas Kallinteris, Arjun KG, Markus
+  Krimmel, et~al.
+\newblock Gymnasium, 2023.
+\newblock URL \url{https://github.com/Farama-Foundation/Gymnasium}.
+
+\bibitem[Tseng et~al.(2017)Tseng, Luo, Cui, Chien, Ten~Haken, and
+  El~Naqa]{tseng2017deep}
+Hao-Hua Tseng, Yi~Luo, Sunan Cui, Jen-Tzung Chien, Randall~K Ten~Haken, and
+  Issam El~Naqa.
+\newblock Deep reinforcement learning for automated radiation adaptation
+  strategies.
+\newblock \emph{Medical Physics}, 44\penalty0 (12):\penalty0 6690--6706, 2017.
+
+\bibitem[Zarepisheh et~al.(2023)Zarepisheh, Hong, Tian, Jia, and
+  Jiang]{zarepisheh2023portpy}
+Masoud Zarepisheh, Linda Hong, Zhen Tian, Xun Jia, and Steve~B Jiang.
+\newblock {PortPy}: An open-source python package for radiation therapy
+  treatment planning optimization.
+\newblock \emph{Journal of Applied Clinical Medical Physics}, 2023.
+
+\end{thebibliography}

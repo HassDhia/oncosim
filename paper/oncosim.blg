@@ -1,0 +1,49 @@
+This is BibTeX, Version 0.99d (TeX Live 2022)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: oncosim.aux
+The style file: plainnat.bst
+Database file #1: references.bib
+Warning--entry type for "towers2023gymnasium" isn't style-file defined
+--line 64 of file references.bib
+You've used 11 entries,
+            2773 wiz_defined-function locations,
+            666 strings with 7237 characters,
+and the built_in function-call counts, 6195 in all, are:
+= -- 510
+> -- 514
+< -- 2
++ -- 173
+- -- 162
+* -- 575
+:= -- 999
+add.period$ -- 33
+call.type$ -- 11
+change.case$ -- 86
+chr.to.int$ -- 11
+cite$ -- 22
+duplicate$ -- 221
+empty$ -- 408
+format.name$ -- 173
+if$ -- 1238
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 10
+newline$ -- 63
+num.names$ -- 44
+pop$ -- 163
+preamble$ -- 1
+purify$ -- 75
+quote$ -- 0
+skip$ -- 188
+stack$ -- 0
+substring$ -- 187
+swap$ -- 11
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 121
+warning$ -- 0
+while$ -- 46
+width$ -- 0
+write$ -- 146
+(There was 1 warning)
