@@ -239,7 +239,18 @@ PPO/Random & 11.7$\times$ & 100.0\% & 3.7$\times$ \\
 The trained PPO agent on AdaptiveRT-v0 discovers a strategy of replanning at specific treatment progress thresholds coupled with moderate dose adjustments, outperforming the conservative ``never replan'' heuristic by a factor of 15.4x. This suggests that RL can identify non-obvious treatment adaptation triggers that fixed clinical protocols miss, particularly in the timing and frequency of replanning decisions.
 
 %% ============================================
-%% 8. LIMITATIONS AND FUTURE WORK
+%% 8. DISCUSSION
+%% ============================================
+\section{Discussion}
+
+\textbf{Expected vs. Actual Results.} We expected PPO to outperform random baselines but anticipated that heuristic agents encoding clinical knowledge would be competitive. The actual results show PPO surpassing even the heuristic baselines on all three environments. The most surprising result is on AdaptiveRT-v0, where PPO achieves 2.351 mean reward compared to 0.153 for the conservative heuristic, a 15.4x improvement. The learned replanning policy discovers that triggering adaptation at specific plan quality thresholds (rather than never replanning or replanning on a fixed schedule) yields substantially better outcomes.
+
+\textbf{Implications for the Field.} These results suggest that the standard clinical approach of fixed-protocol treatment planning leaves significant optimization potential untapped. The 11.7x improvement on BeamSelection-v0 indicates that even simple beam arrangement decisions benefit from learned policies. For DoseFractionation-v0, the near-zero reward achieved by PPO (compared to -2.112 for random) suggests that adaptive dose scheduling based on current tumor state can substantially improve the TCP-NTCP trade-off compared to fixed 2 Gy fractionation. If these findings transfer to 3D clinical planning environments, they would support increased adoption of RL-based decision support in treatment planning workflows.
+
+\textbf{What Would Change Our Conclusions.} Our conclusions would be weakened if (a) a simple heuristic policy were found that matches PPO performance on any environment without learning, indicating insufficient environment complexity; (b) the physics models were shown to produce dose distributions inconsistent with clinical Monte Carlo simulations by more than 20\%, undermining the physical grounding of our reward signals; or (c) PPO performance failed to scale with increased training budget beyond 90,000 timesteps, suggesting the current results reflect overfitting rather than genuine policy improvement.
+
+%% ============================================
+%% 9. LIMITATIONS AND FUTURE WORK
 %% ============================================
 \section{Limitations and Future Work}
 
@@ -255,7 +266,7 @@ OncoSim makes several simplifying assumptions for tractability:
 Future work includes 3D voxelized environments, integration with PortPy \citep{zarepisheh2023portpy} for clinical dose calculation, multi-objective reward formulations, and transfer learning experiments between difficulty tiers. We also plan to add environments for brachytherapy planning and proton therapy beam delivery.
 
 %% ============================================
-%% 9. FALSIFIABILITY
+%% 10. FALSIFIABILITY
 %% ============================================
 \section{Falsifiability Statement}
 
@@ -269,7 +280,7 @@ The claims in this paper are falsifiable through the following mechanisms:
 \end{enumerate}
 
 %% ============================================
-%% 10. CONCLUSION
+%% 11. CONCLUSION
 %% ============================================
 \section{Conclusion}
 

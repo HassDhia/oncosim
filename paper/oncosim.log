@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) (preloaded format=pdflatex 2023.3.16)  4 MAR 2026 10:32
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) (preloaded format=pdflatex 2023.3.16)  4 MAR 2026 10:35
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -465,20 +465,19 @@ pdfTeX warning (ext4): destination with the same identifier (name{table.1}) has
  been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.249     \item \textbf
-                       {2D dose calculation.} The pencil beam model operates...
-] (./oncosim.bbl [6]) [7] (./oncosim.aux)
+l.247 
+      ] [6] (./oncosim.bbl [7]) [8] (./oncosim.aux)
 Package rerunfilecheck Info: File `oncosim.out' has not changed.
-(rerunfilecheck)             Checksum: 54AF79875F7A040E63350A53298B6A18;2320.
+(rerunfilecheck)             Checksum: 3653B689026A37CECCEE0CF64371CBE6;2415.
  ) 
 Here is how much of TeX's memory you used:
- 11071 strings out of 478268
- 169170 string characters out of 5846347
+ 11074 strings out of 478268
+ 169198 string characters out of 5846347
  476719 words of memory out of 5000000
- 29077 multiletter control sequences out of 15000+600000
+ 29078 multiletter control sequences out of 15000+600000
  479092 words of font info for 65 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 60i,11n,63p,949b,439s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 60i,11n,63p,949b,449s stack positions out of 10000i,1000n,20000p,200000b,200000s
 {/usr/local/texlive/2022/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
 }</usr/local/texlive/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb>
 </usr/local/texlive/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><
@@ -496,10 +495,10 @@ e/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive
 /2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></usr/local/texlive/
 2022/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texl
 ive/2022/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on oncosim.pdf (7 pages, 222688 bytes).
+Output written on oncosim.pdf (8 pages, 225695 bytes).
 PDF statistics:
- 269 PDF objects out of 1000 (max. 8388607)
- 225 compressed objects within 3 object streams
- 55 named destinations out of 1000 (max. 500000)
- 145 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 277 PDF objects out of 1000 (max. 8388607)
+ 232 compressed objects within 3 object streams
+ 57 named destinations out of 1000 (max. 500000)
+ 153 words of extra memory for PDF output out of 10000 (max. 10000000)
 
